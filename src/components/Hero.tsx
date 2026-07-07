@@ -29,8 +29,8 @@ export default function Hero() {
       <div className="lg:col-span-4 mt-12 lg:mt-0">
         <div className="relative w-full aspect-square border-4 border-black shadow-neo bg-surface-variant overflow-hidden">
           <Image
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzkm1yj7y6s7AIgCIaeznxm6KGNjkQwYv6ZP6qJiVldhavqrYnzlBRzSwpgaSFtmAF2EZlfRfBz919AtbfJYYIBykgE6Z1WlSnW3BNe56p0cv534gETwZv9xMZGOUbR-q0H-Yr-EP-8tIhvrVxDgzlBJGjfhtDH-lXEMLftDvxEjyisF3Jme4rPWsPl5tLHQ5dpn8o2Jk67lIxDe4OGCrAMmXP-SL-8dvgRuGyVTPw2UduOYtf6lH10Q"
-            alt="Alex Chen, software engineer and architect, portrait"
+            src="/my_image.jpg"
+            alt="Ranajit Dey Picture"
             fill
             className="object-cover grayscale"
             priority
