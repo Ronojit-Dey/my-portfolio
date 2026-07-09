@@ -29,7 +29,7 @@ export default function Hero() {
       <div className="lg:col-span-4 mt-12 lg:mt-0">
         <div className="relative w-full aspect-square border-4 border-black shadow-neo bg-surface-variant overflow-hidden">
           <Image
-            src="/my_image.jpg"
+            src="/my_image.webp"
             alt="Ranajit Dey Picture"
             fill
             className="object-cover grayscale"
