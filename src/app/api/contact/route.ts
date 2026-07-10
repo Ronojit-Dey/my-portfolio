@@ -36,7 +36,7 @@ export async function POST(req: NextRequest) {
       from: FROM_ADDRESS,
       to: TO_ADDRESS,
       replyTo: email,
-      subject: "New portfolio lead // ENGINEER_CORE",
+      subject: "Message from Portfolio",
       text: [
         `New collaboration inquiry from ${email}`,
         message ? `\nMessage:\n${message}` : "",
