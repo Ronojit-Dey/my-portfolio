@@ -40,8 +40,8 @@ export default function Navbar() {
           {/* Desktop Resume Download Button */}
           <Button
             as="a"
-            href="#"
-            download
+            href="/Ranajit_Dey_Resume.pdf"
+            download="Ranajit_Dey_Resume.pdf"
             variant="primary"
             size="sm"
             className="hidden md:inline-flex items-center gap-1.5"
@@ -76,8 +76,8 @@ export default function Navbar() {
             {/* Mobile Resume Download Button */}
             <Button
               as="a"
-              href="#"
-              download
+              href="/Ranajit_Dey_Resume.pdf"
+              download="Ranajit_Dey_Resume.pdf"
               variant="primary"
               size="md"
               className="inline-flex items-center justify-center gap-1.5"

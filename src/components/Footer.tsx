@@ -12,14 +12,14 @@ export default function Footer() {
 
           <div className="flex flex-col md:items-end justify-between h-full">
             <div className="flex gap-margin-md font-display uppercase mb-8">
-              <a href="#" className="hover:text-primary-container transition-colors">
+              <a href="https://github.com/Ronojit-Dey" className="hover:text-primary-container transition-colors">
                 GITHUB
               </a>
-              <a href="#" className="hover:text-primary-container transition-colors">
+              <a href="https://www.linkedin.com/in/ranajit-dey-4b8911275/" className="hover:text-primary-container transition-colors">
                 LINKEDIN
               </a>
-              <a href="#" className="hover:text-primary-container transition-colors">
-                DOCS
+              <a href="https://x.com/Rono_Jit_" className="hover:text-primary-container transition-colors">
+                TWITTER
               </a>
             </div>
             <div className="font-mono text-label-mono uppercase text-on-surface-variant text-right">

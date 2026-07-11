@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo_Narrow, Geist, JetBrains_Mono } from "next/font/google";
+import Analytics from "@/components/Analytics";
 import "./globals.css";
 
 const archivoNarrow = Archivo_Narrow({
@@ -27,6 +28,9 @@ export const metadata: Metadata = {
   title: "ENGINEER_CORE | Portfolio",
   description:
     "Architecting high-performance backends and data pipelines that turn raw chaos into actionable intelligence.",
+    verification: {
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
+  },
 };
 
 export default function RootLayout({
@@ -41,6 +45,7 @@ export default function RootLayout({
     >
       <body className="bg-background font-body text-on-surface antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
