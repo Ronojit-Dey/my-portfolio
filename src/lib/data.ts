@@ -8,6 +8,9 @@ import {
   Share2,
   TrendingUp,
   LayoutGrid,
+  Search,
+  CheckCircle2,
+  Brain,
   type LucideIcon,
 } from "lucide-react";
 
@@ -37,21 +40,19 @@ export interface ExperienceEntry {
 
 export const experienceEntries: ExperienceEntry[] = [
   {
-    role: "Lead Data Engineer",
-    company: "QUANTUM_FLOW SOLUTIONS",
-    period: "2022 - PRESENT",
-    description:
-      "Scaled real-time data pipelines processing 2TB+ daily. Implemented automated anomaly detection reducing latency by 40%.",
-    tags: ["APACHE_KAFKA", "PYSPARK", "AWS_REDSHIFT"],
+    role: "Operations Executive",
+    company: "123GREETINGS",
+    period: "2025 - PRESENT",
+    description: "Perform website quality assurance, production testing, SEO audits, analytics tracking, and cross-platform validation to improve digital products.",
+    tags: ["SEO_AUDITING", "MOBILE_TESTING", "GA4", "PLAYWRIGHT"],
     markerTone: "primary",
   },
   {
-    role: "Backend Architect",
-    company: "NEXUS_CORE SYSTEMS",
-    period: "2020 - 2022",
-    description:
-      "Built high-concurrency microservices in Go. Engineered custom ORM layer for legacy database integration.",
-    tags: ["GOLANG", "POSTGRES", "DOCKER"],
+    role: "Data Science Intern",
+    company: "RENU SHARMA FOUNDATION",
+    period: "2025 - 2025",
+    description: "Built clean data transformation scripts and analytical models to process organizational operational workflows.",
+    tags: ["PYTHON", "PANDAS", "JUPYTER"],
     markerTone: "secondary",
   },
 ];
@@ -60,57 +61,60 @@ export interface ProjectEntry {
   title: string;
   description: string;
   icon: LucideIcon;
-  span: "large" | "small";
-  bg: string;
-  textColor: string;
-  actions: { label: string; tone: "black" | "white" | "primary" }[];
-  image?: string;
+  image: string;
+  ctaLabel: string;
+  ctaHref: string;
 }
 
+// Exactly 6 target portfolio item repositories
 export const projectEntries: ProjectEntry[] = [
   {
-    title: "NEURAL_NET VISUALIZER_V4",
-    description:
-      "An open-source React & Three.js platform for visualizing multi-layer perceptron training cycles in 3D space with real-time gradient maps.",
-    icon: Share2,
-    span: "large",
-    bg: "bg-primary-container",
-    textColor: "text-white",
-    actions: [
-      { label: "SOURCE", tone: "black" },
-      { label: "LIVE_DEMO", tone: "white" },
-    ],
+    title: "NEURAL_NET_VISUALIZER",
+    description: "An open-source React & Three.js platform for visualizing multi-layer perceptron training cycles in 3D space with real-time gradient maps.",
+    icon: Brain,
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBU3Bt5o0RPulyhSEYk8bcKIYMioh6ugs_fNkVg8-gpLn07Q8nWz-EWo9WH6gsOpnQ99TwiST7pQTVRLhXbLZgSrCfcxxXSugNwNUD6r0M-mPRONr4GXIowL5v_QOnxZdvFNLCre-nJtVapy2ByJgjvLlV8nsJdMkEjk8h-EsWcYHCtLBXBkeJIwKib6hSlMpjq_FiubYpV8la9xEHgfCGfNek9oVDrATT_bCsyPwTqhLhGbdY9U0FdA",
+    ctaLabel: "GITHUB_REPOSITORY",
+    ctaHref: "#",
   },
   {
     title: "AUTO_SCRAPE_DB",
-    description:
-      "Distributed Python scraper with automatic proxy rotation and SQL data validation schemas.",
-    icon: LayoutGrid,
-    span: "small",
-    bg: "bg-secondary-fixed",
-    textColor: "text-black",
-    actions: [{ label: "VIEW_DETAILS", tone: "black" }],
+    description: "Distributed Python scraper with automatic proxy rotation and SQL data validation schemas.",
+    icon: Database,
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA2xeAmkZm2NuoaEWMC45b1vxzoXXSEhznCfLhVeAYZUCPPxeXO0x1jQz6kOWBvpTQaYtxCdinMjY-cSY3ze613sm7dnsshC_QjO_CeeaG0QVvZOtTrh2gkm1yQy-ALZhXrUnTwfXY8dubYEOydIjYYCJWgltBhsTT20VsZDh-xCguWBCcKRpamYmLaOrscxXUeKDOl4rr3j2yCyyFqXtUtj8qOhb3GRdS84X8O3_JrSGDU22HpXlDd7w",
+    ctaLabel: "GITHUB_REPOSITORY",
+    ctaHref: "#",
   },
   {
     title: "ALGO_TRADER_01",
-    description:
-      "Backtesting engine for HFT strategies using historical market depth data and Pandas optimization.",
+    description: "Backtesting engine for HFT strategies using historical market depth data and Pandas optimization.",
     icon: TrendingUp,
-    span: "small",
-    bg: "bg-tertiary-fixed",
-    textColor: "text-black",
-    actions: [{ label: "VIEW_DETAILS", tone: "black" }],
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBU3Bt5o0RPulyhSEYk8bcKIYMioh6ugs_fNkVg8-gpLn07Q8nWz-EWo9WH6gsOpnQ99TwiST7pQTVRLhXbLZgSrCfcxxXSugNwNUD6r0M-mPRONr4GXIowL5v_QOnxZdvFNLCre-nJtVapy2ByJgjvLlV8nsJdMkEjk8h-EsWcYHCtLBXBkeJIwKib6hSlMpjq_FiubYpV8la9xEHgfCGfNek9oVDrATT_bCsyPwTqhLhGbdY9U0FdA",
+    ctaLabel: "GITHUB_REPOSITORY",
+    ctaHref: "#",
   },
   {
-    title: "ANALYTICS_DASHBOARD_UI",
-    description: "A custom-built analytics framework for marketing attribution using D3.js and Go backends.",
-    icon: LayoutGrid,
-    span: "large",
-    bg: "bg-surface-container-highest",
-    textColor: "text-black",
-    actions: [{ label: "DEMO_01", tone: "primary" }],
-    image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAVFyqvehoPlVC7hVp9-_N3NI5HPP2qpHXEJmMGPbQFvzYbxYjaQmjwLR6bYxQMnpNEXS8vDi79UikfEtPZAMr-D6bYW6p_BtO6tL7A7pLycJsK1woKfYDeMKkhUXe5HPZEU6ghLZJx6LxrMoGo94i1CW0t7S5mIYtdETLKN-38XDm-NcmqdkPPg-YC9G6ct_CId401GvDsb0EyjauHKRPerdcQp7H3SdIzF7U12-q8b1U1Gwjdkq4Yzw",
+    title: "QA_WORKBENCH_CORE",
+    description: "A fast automated framework for UI element overlap detection using FastAPI, OpenCV, and automated black-box regression algorithms.",
+    icon: CheckCircle2,
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA2xeAmkZm2NuoaEWMC45b1vxzoXXSEhznCfLhVeAYZUCPPxeXO0x1jQz6kOWBvpTQaYtxCdinMjY-cSY3ze613sm7dnsshC_QjO_CeeaG0QVvZOtTrh2gkm1yQy-ALZhXrUnTwfXY8dubYEOydIjYYCJWgltBhsTT20VsZDh-xCguWBCcKRpamYmLaOrscxXUeKDOl4rr3j2yCyyFqXtUtj8qOhb3GRdS84X8O3_JrSGDU22HpXlDd7w",
+    ctaLabel: "GITHUB_REPOSITORY",
+    ctaHref: "#",
+  },
+  {
+    title: "TALK_TO_PDF_LLM",
+    description: "An intelligent document chat platform utilizing Hugging Face open-source language models and FAISS index vectors for deep query context.",
+    icon: Terminal,
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBU3Bt5o0RPulyhSEYk8bcKIYMioh6ugs_fNkVg8-gpLn07Q8nWz-EWo9WH6gsOpnQ99TwiST7pQTVRLhXbLZgSrCfcxxXSugNwNUD6r0M-mPRONr4GXIowL5v_QOnxZdvFNLCre-nJtVapy2ByJgjvLlV8nsJdMkEjk8h-EsWcYHCtLBXBkeJIwKib6hSlMpjq_FiubYpV8la9xEHgfCGfNek9oVDrATT_bCsyPwTqhLhGbdY9U0FdA",
+    ctaLabel: "GITHUB_REPOSITORY",
+    ctaHref: "#",
+  },
+  {
+    title: "SEO_AUDIT_TRACKER",
+    description: "An optimization logger tracking core web vitals, indexation maps, and search impressions connected to GA4 API loops.",
+    icon: Search,
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA2xeAmkZm2NuoaEWMC45b1vxzoXXSEhznCfLhVeAYZUCPPxeXO0x1jQz6kOWBvpTQaYtxCdinMjY-cSY3ze613sm7dnsshC_QjO_CeeaG0QVvZOtTrh2gkm1yQy-ALZhXrUnTwfXY8dubYEOydIjYYCJWgltBhsTT20VsZDh-xCguWBCcKRpamYmLaOrscxXUeKDOl4rr3j2yCyyFqXtUtj8qOhb3GRdS84X8O3_JrSGDU22HpXlDd7w",
+    ctaLabel: "GITHUB_REPOSITORY",
+    ctaHref: "#",
   },
 ];
 
@@ -120,21 +124,9 @@ export interface FaqEntry {
 }
 
 export const faqEntries: FaqEntry[] = [
-  {
-    question: "WHAT IS YOUR PREFERRED STACK?",
-    answer:
-      "Primary focus on Python for data/automation, Go for performance backends, and React for specialized internal tooling. I leverage AWS and GCP for cloud infrastructure.",
-  },
-  {
-    question: "ARE YOU OPEN TO FREELANCE?",
-    answer:
-      "Yes. I specialize in building MVP backends, data scrapers, and automation pipelines for startups and scale-ups.",
-  },
-  {
-    question: "WHERE ARE YOU LOCATED?",
-    answer:
-      "Operating from a remote terminal in Berlin, Germany. Available for global collaboration in GMT/EST timezones.",
-  },
+  { question: "WHAT IS YOUR PREFERRED STACK?", answer: "Primary focus on Python for data/automation, Go for performance backends, and React for specialized internal tooling." },
+  { question: "ARE YOU OPEN TO FREELANCE?", answer: "Yes. I specialize in building MVP backends, data scrapers, and automation pipelines for startups and scale-ups." },
+  { question: "WHERE ARE YOU LOCATED?", answer: "Operating from a remote terminal in Berlin, Germany. Available for global collaboration in GMT/EST timezones." },
 ];
 
 export const tickerStatus = [

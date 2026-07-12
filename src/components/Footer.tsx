@@ -25,7 +25,7 @@ export default function Footer() {
             <div className="font-mono text-label-mono uppercase text-on-surface-variant text-right">
               SYSTEM_STABLE_2026 © ALL RIGHTS RESERVED
               <br />
-              V.2.0.4 // NEO-BRUTALIST_CORE
+              V.2.0.4
             </div>
           </div>
         </div>

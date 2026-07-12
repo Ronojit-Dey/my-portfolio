@@ -1,70 +1,44 @@
-import Image from "next/image";
-import Button from "@/ui/Button";
+import FolderCard from "@/ui/FolderCard";
 import { projectEntries } from "@/lib/data";
 
 export default function Projects() {
   return (
     <section className="py-margin-lg" id="projects">
-      <div className="flex justify-between items-end mb-margin-md">
-        <h2 className="font-display text-headline-lg uppercase border-l-8 border-black pl-4">
-          PROJECT_REPOS
-        </h2>
-        <a
-          href="#"
-          className="font-display uppercase underline decoration-4 underline-offset-4 hover:text-primary-container"
-        >
-          VIEW_ALL_GITHUB
-        </a>
-      </div>
+      <div className="bg-on-background border-4 border-black shadow-neo-lg rounded-[32px] md:rounded-[40px] p-4 sm:p-6 md:p-16">
+        <div className="flex justify-between items-end mb-margin-md flex-wrap gap-4 px-2">
+          <div>
+            <h2 className="font-display text-headline-md md:text-headline-lg uppercase text-white mb-3">
+              PROJECT_REPOS
+            </h2>
+            <div className="w-24 h-2 bg-primary-container border-2 border-white" />
+          </div>
+          <a
+            href="https://github.com/Ronojit-Dey"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-display text-sm md:text-base uppercase underline decoration-4 underline-offset-4 text-white hover:text-primary-container transition-colors"
+          >
+            VIEW_ALL_GITHUB
+          </a>
+        </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter">
-        {projectEntries.map((project) => {
-          const Icon = project.icon;
-          return (
-            <div
-              key={project.title}
-              className={[
-                "border-4 border-black p-gutter shadow-neo flex flex-col justify-between",
-                project.bg,
-                project.span === "large" ? "md:col-span-7 min-h-[400px]" : "md:col-span-5",
-              ].join(" ")}
-            >
-              <div>
-                {project.image && (
-                  <div className="relative w-full h-48 border-4 border-black mb-6 overflow-hidden">
-                    <Image
-                      src={project.image}
-                      alt={`${project.title} preview`}
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                )}
-                <div className="flex justify-between items-start mb-gutter">
-                  <h3
-                    className={`font-display text-headline-md uppercase leading-tight ${project.textColor}`}
-                  >
-                    {project.title}
-                  </h3>
-                  {!project.image && (
-                    <Icon className={project.textColor} size={36} strokeWidth={2} />
-                  )}
-                </div>
-                <p className={`font-body mb-margin-md ${project.textColor}`}>
-                  {project.description}
-                </p>
-              </div>
+        {/* Mobile 2-Pair Layout Matrix config (2 cols on mobile, 3 cols on large display) */}
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6 lg:gap-10 mt-12">
+          {projectEntries.map((project, index) => {
+            // Hardcoded structural layout checkerboard tone assignments:
+            // Box 1 (idx 0) -> white, Box 2 (idx 1) -> orange, Box 3 (idx 2) -> white
+            // Box 4 (idx 3) -> orange, Box 5 (idx 4) -> white, Box 6 (idx 5) -> orange
+            const assignedTone = index % 2 === 0 ? "neutral" : "accent";
 
-              <div className="flex gap-4">
-                {project.actions.map((action) => (
-                  <Button key={action.label} variant={action.tone} size="md">
-                    {action.label}
-                  </Button>
-                ))}
-              </div>
-            </div>
-          );
-        })}
+            return (
+              <FolderCard 
+                key={project.title} 
+                {...project} 
+                tone={assignedTone} 
+              />
+            );
+          })}
+        </div>
       </div>
     </section>
   );
