@@ -84,28 +84,42 @@ export interface ExperienceEntry {
   role: string;
   company: string;
   period: string;
-  description: string;
+  bulletPoints: string[];
   tags: string[];
   markerTone: "primary" | "secondary";
+  themeStyle: "light" | "dark"; // Controls the contrast theme injection
 }
 
 export const experienceEntries: ExperienceEntry[] = [
   {
     role: "Operations Executive",
-    company: "123GREETINGS",
-    period: "2025 - PRESENT",
-    description: "Perform website quality assurance, production testing, SEO audits, analytics tracking, and cross-platform validation to improve digital products.",
-    tags: ["SEO_AUDITING", "MOBILE_TESTING", "GA4", "PLAYWRIGHT"],
+    company: "INTRASOFT TECHNOLOGIES / 123GREETINGS",
+    period: "NOV 2025 – PRESENT",
+    bulletPoints: [
+      "Optimized website audit scores from 45 to 90+ across SEO, accessibility, and performance metrics.",
+      "Conducted end-to-end web and mobile QA testing (Android & iOS) ensuring stable production deployments.",
+      "Monitored performance loops and user actions using GA4, Google Tag Manager, and Search Console.",
+      "Managed ticket lifecycles and coordinated with developers using Git/GitHub workflows for issue validation.",
+      "Created daily operational tracking systems and analytical reporting dashboards inside Excel."
+    ],
+    tags: ["WEB_QA", "SEO_AUDITS", "GA4", "MOBILE_TESTING", "GIT_WORKFLOWS"],
     markerTone: "primary",
+    themeStyle: "light" // White card theme
   },
   {
     role: "Data Science Intern",
-    company: "RENU SHARMA FOUNDATION",
-    period: "2025 - 2025",
-    description: "Built clean data transformation scripts and analytical models to process organizational operational workflows.",
-    tags: ["PYTHON", "PANDAS", "JUPYTER"],
+    company: "RENU SHARMA FOUNDATION (REMOTE)",
+    period: "AUG 2025 – OCT 2025",
+    bulletPoints: [
+      "Engineered machine learning models to predict product pricing, evaluating R² and error metrics.",
+      "Performed Exploratory Data Analysis (EDA) and visualization on large product sales datasets.",
+      "Designed and solved structured SQL analytical queries for data extraction and database handling.",
+      "Collaborated in a development team to engineer an AutoML platform using a shared GitHub repository."
+    ],
+    tags: ["MACHINE_LEARNING", "PYTHON", "SQL", "EDA", "AUTO_ML"],
     markerTone: "secondary",
-  },
+    themeStyle: "dark" // High-contrast inverted dark theme
+  }
 ];
 
 export interface ProjectEntry {
