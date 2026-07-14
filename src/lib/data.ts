@@ -5,20 +5,71 @@ import {
   Settings2,
   Terminal,
   LineChart,
+  PieChart,
+  Layers,
   Share2,
   TrendingUp,
   LayoutGrid,
   Search,
+  Cpu,
   CheckCircle2,
+  GitBranch,
+  Globe,
   Brain,
   type LucideIcon,
 } from "lucide-react";
+
+export interface TechItem {
+  name: string;
+  icon: LucideIcon;
+  level: string; // Used for a structural neo-brutalism indicator meter
+}
+
+export interface TechCategory {
+  groupName: string;
+  description: string;
+  items: TechItem[];
+}
+
+export const techMatrix: TechCategory[] = [
+  {
+    groupName: "INGEST_&_COMPUTE",
+    description: "Core programming layers and automation scripts",
+    items: [
+      { name: "PYTHON", icon: Code2, level: "90%" },
+      { name: "FASTAPI", icon: Cpu, level: "75%" },
+      { name: "GO_LANG", icon: Terminal, level: "60%" },
+      { name: "GIT/VERSION", icon: GitBranch, level: "85%" },
+    ],
+  },
+  {
+    groupName: "STORE_&_MANAGE",
+    description: "Database architectures and structured query environments",
+    items: [
+      { name: "SQL", icon: Database, level: "90%" },
+      { name: "POSTGRESQL", icon: Layers, level: "85%" },
+      { name: "MYSQL", icon: Database, level: "80%" },
+      { name: "AUTOMATION", icon: Settings2, level: "85%" },
+    ],
+  },
+  {
+    groupName: "ANALYZE_&_VISUALIZE",
+    description: "Data intelligence tools and analytics processing engines",
+    items: [
+      { name: "PANDAS / NUMPY", icon: BarChart3, level: "90%" },
+      { name: "POWER_BI / EXCEL", icon: PieChart, level: "85%" },
+      { name: "DATA_VIS (MATPLOTLIB)", icon: LineChart, level: "85%" },
+      { name: "GA4 / SEO_AUDIT", icon: Search, level: "80%" },
+    ],
+  },
+];
 
 export interface StackItem {
   label: string;
   icon: LucideIcon;
   tone: "primary" | "secondary" | "tertiary" | "neutral";
 }
+
 
 export const stackItems: StackItem[] = [
   { label: "PYTHON", icon: Code2, tone: "primary" },
