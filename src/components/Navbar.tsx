@@ -6,8 +6,10 @@ import Button from "@/ui/Button";
 
 const navLinks = [
   { href: "#stack", label: "STACK" },
-  { href: "#projects", label: "PROJECTS" },
   { href: "#experience", label: "EXPERIENCE" },
+  { href: "#projects", label: "PROJECTS" },
+  { href: "#faq", label: "FAQ" },
+  { href: "#contact", label: "CONTACT" },
 ];
 
 export default function Navbar() {
