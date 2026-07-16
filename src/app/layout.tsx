@@ -3,7 +3,7 @@ import { Archivo_Narrow, Geist, JetBrains_Mono } from "next/font/google";
 import Analytics from "@/components/Analytics";
 import "./globals.css";
 
-const SITE_URL = "https://my-portfolio-blue-alpha-72.vercel.app/";
+const SITE_URL = "https://ranajitdey.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
