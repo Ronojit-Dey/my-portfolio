@@ -7,7 +7,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 const FROM_ADDRESS = "onboarding@resend.dev";
 
 // Fallback configuration mapped to your target delivery inbox
-const TO_ADDRESS = "rana.o62004@gmail.com";
+const TO_ADDRESS = "rana.062004@gmail.com";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
