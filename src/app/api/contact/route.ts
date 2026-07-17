@@ -3,9 +3,11 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-// Where new-lead notifications land. Set in .env.local.
-const TO_ADDRESS = process.env.CONTACT_TO_ADDRESS ?? "you@example.com";
-const FROM_ADDRESS = process.env.CONTACT_FROM_ADDRESS ?? "portfolio@yourdomain.com";
+// Fixed sandbox email address required by Resend free tier
+const FROM_ADDRESS = "onboarding@resend.dev";
+
+// Fallback configuration mapped to your target delivery inbox
+const TO_ADDRESS = "rana.o62004@gmail.com";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -35,11 +37,11 @@ export async function POST(req: NextRequest) {
     const { error } = await resend.emails.send({
       from: FROM_ADDRESS,
       to: TO_ADDRESS,
-      replyTo: email,
-      subject: "Message from Portfolio",
+      replyTo: email, // Allows you to hit "Reply" directly in your Gmail inbox to answer them
+      subject: `PORTFOLIO_LEAD: Transmission from ${email}`,
       text: [
-        `New collaboration inquiry from ${email}`,
-        message ? `\nMessage:\n${message}` : "",
+        `New collaboration inquiry from: ${email}`,
+        message ? `\nMessage Context:\n${message}` : "\nNo structural text message appended.",
       ].join(""),
     });
 
