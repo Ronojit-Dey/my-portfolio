@@ -28,13 +28,27 @@ export default function Hero() {
 
       <div className="lg:col-span-4 mt-12 lg:mt-0">
         <div className="relative w-full aspect-square border-4 border-black shadow-neo bg-surface-variant overflow-hidden">
+          
+          {/* TEMPORARY COMMENTED OUT ORIGINAL BLACK & WHITE IMAGE CODE:
           <Image
-            src="/my_image.webp"
+            src="/my_and_shyanil.webp"
             alt="Ranajit Dey Picture"
             fill
             className="object-cover grayscale"
             priority
           />
+          */}
+
+          {/* TEMPORARY FULL-COLOR SELFIE REPLACEMENT CODE: */}
+          <Image
+            src="/my_and_shyanil.webp"
+            alt="Ranajit and Shyanil Selfie"
+            fill
+            className="object-cover"
+            priority
+          />
+
+
           <div className="absolute bottom-0 left-0 right-0 bg-black text-white p-4 font-mono text-label-mono">
             ID: CORE_ENGINEER_01 // STABLE
           </div>
