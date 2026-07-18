@@ -196,7 +196,6 @@ export const faqEntries: FaqEntry[] = [
 
 export const tickerStatus = [
   { label: "SYSTEM STATUS:", value: "AVAILABLE_FOR_NEW_OPPORTUNITIES" },
-  { label: "LATENCY:", value: "24MS" },
-  { label: "UPTIME:", value: "99.9%" },
-  { label: "BUILD:", value: "STABLE_ARCH_01" },
+  { label: "LOCATION:", value: "KOLKATA, IN // OPEN_TO_REMOTE" },
+  { label: "AVG_RESPONSE_TIME:", value: "<24H" },
 ];

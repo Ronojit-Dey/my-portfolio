@@ -12,15 +12,30 @@ export default function Footer() {
 
           <div className="flex flex-col md:items-end justify-between h-full">
             <div className="flex gap-margin-md font-display uppercase mb-8">
-              <a href="https://github.com/Ronojit-Dey" className="hover:text-primary-container transition-colors">
-                GITHUB
+              <a  href="https://github.com/Ronojit-Dey"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary-container transition-colors"
+          >
+            GITHUB
               </a>
-              <a href="https://www.linkedin.com/in/ranajit-dey-4b8911275/" className="hover:text-primary-container transition-colors">
-                LINKEDIN
+              <a href="https://www.linkedin.com/in/ranajit-dey-4b8911275/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary-container transition-colors"
+          >
+            LINKEDIN
               </a>
-              <a href="https://x.com/Rono_Jit_" className="hover:text-primary-container transition-colors">
-                TWITTER
+              <a href="https://x.com/Rono_Jit_"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary-container transition-colors"
+          >
+            TWITTER
               </a>
+              <a href="/privacy" className="hover:text-primary-container transition-colors">
+                PRIVACY_POLICY
+                </a>
             </div>
             <div className="font-mono text-label-mono uppercase text-on-surface-variant text-right">
               SYSTEM_STABLE_2026 © ALL RIGHTS RESERVED
