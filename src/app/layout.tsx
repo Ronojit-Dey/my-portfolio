@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo_Narrow, Geist, JetBrains_Mono } from "next/font/google";
 import Analytics from "@/components/Analytics";
+import ScrollToTop from "@/components/ScrollToTop";
 import "./globals.css";
 
 const SITE_URL = "https://ranajitdey.vercel.app";
@@ -70,9 +71,14 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${archivoNarrow.variable} ${geist.variable} ${jetbrainsMono.variable} scroll-smooth`}
+      suppressHydrationWarning
     >
-      <body className="bg-background font-body text-on-surface antialiased">
+      <body 
+        className="bg-background font-body text-on-surface antialiased"
+        suppressHydrationWarning
+      >
         {children}
+        <ScrollToTop />
         <Analytics />
       </body>
     </html>
