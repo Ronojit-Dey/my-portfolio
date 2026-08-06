@@ -134,20 +134,20 @@ export interface ProjectEntry {
 // Exactly 6 target portfolio item repositories
 export const projectEntries: ProjectEntry[] = [
   {
-    title: "NEURAL_NET_VISUALIZER",
-    description: "An open-source React & Three.js platform for visualizing multi-layer perceptron training cycles in 3D space with real-time gradient maps.",
+    title: "WALMART_SALES_ANALYTICS",
+    description: "End-to-end Data cleaning, ETL, SQL analytics, and interactive business reporting using Python, MySQL and PostgreSQL.",
     icon: Brain,
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBU3Bt5o0RPulyhSEYk8bcKIYMioh6ugs_fNkVg8-gpLn07Q8nWz-EWo9WH6gsOpnQ99TwiST7pQTVRLhXbLZgSrCfcxxXSugNwNUD6r0M-mPRONr4GXIowL5v_QOnxZdvFNLCre-nJtVapy2ByJgjvLlV8nsJdMkEjk8h-EsWcYHCtLBXBkeJIwKib6hSlMpjq_FiubYpV8la9xEHgfCGfNek9oVDrATT_bCsyPwTqhLhGbdY9U0FdA",
     ctaLabel: "GITHUB_REPOSITORY",
-    ctaHref: "#",
+    ctaHref: "https://github.com/Ronojit-Dey/Walmart_analysis_Project",
   },
   {
-    title: "AUTO_SCRAPE_DB",
-    description: "Distributed Python scraper with automatic proxy rotation and SQL data validation schemas.",
+    title: "LIVE_MARKET_PULSE",
+    description: "Real-time e-commerce analytics dashboard powered by PostgreSQL, Supabase Realtime, Python automation, Github Actions and Next.js.",
     icon: Database,
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA2xeAmkZm2NuoaEWMC45b1vxzoXXSEhznCfLhVeAYZUCPPxeXO0x1jQz6kOWBvpTQaYtxCdinMjY-cSY3ze613sm7dnsshC_QjO_CeeaG0QVvZOtTrh2gkm1yQy-ALZhXrUnTwfXY8dubYEOydIjYYCJWgltBhsTT20VsZDh-xCguWBCcKRpamYmLaOrscxXUeKDOl4rr3j2yCyyFqXtUtj8qOhb3GRdS84X8O3_JrSGDU22HpXlDd7w",
+    image: "/Live_market_pulse.webp",
     ctaLabel: "GITHUB_REPOSITORY",
-    ctaHref: "#",
+    ctaHref: "https://github.com/Ronojit-Dey/ecommerce-dashboard",
   },
   {
     title: "ALGO_TRADER_01",
