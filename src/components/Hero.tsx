@@ -36,7 +36,7 @@ export default function Hero() {
         {/* Constrained max-width container for mobile balance */}
         <div className="relative w-full max-w-xs sm:max-w-sm lg:max-w-none mx-auto aspect-square border-4 border-black shadow-neo bg-surface-variant overflow-hidden">
           <Image
-            src="/my_and_shyanil.webp"
+            src="/my_image.webp"
             alt="Ranajit and Shyanil Selfie"
             fill
             className="object-cover"
