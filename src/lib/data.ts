@@ -150,12 +150,12 @@ export const projectEntries: ProjectEntry[] = [
     ctaHref: "https://github.com/Ronojit-Dey/ecommerce-dashboard",
   },
   {
-    title: "ALGO_TRADER_01",
-    description: "Backtesting engine for HFT strategies using historical market depth data and Pandas optimization.",
+    title: "RELOCATION_COMPASS",
+    description: "Global cost-of-living and purchasing-power analytics engine covering 4,900+ cities with FastAPI, MongoDB Atlas, React, and interactive visualizations.",
     icon: TrendingUp,
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBU3Bt5o0RPulyhSEYk8bcKIYMioh6ugs_fNkVg8-gpLn07Q8nWz-EWo9WH6gsOpnQ99TwiST7pQTVRLhXbLZgSrCfcxxXSugNwNUD6r0M-mPRONr4GXIowL5v_QOnxZdvFNLCre-nJtVapy2ByJgjvLlV8nsJdMkEjk8h-EsWcYHCtLBXBkeJIwKib6hSlMpjq_FiubYpV8la9xEHgfCGfNek9oVDrATT_bCsyPwTqhLhGbdY9U0FdA",
+    image: "/relocation_project_preview.webp",
     ctaLabel: "GITHUB_REPOSITORY",
-    ctaHref: "#",
+    ctaHref: "https://github.com/Ronojit-Dey/relocation-compass",
   },
   {
     title: "QA_WORKBENCH_CORE",
