@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Menu, X, Download } from "lucide-react";
+import { trackEvent } from "@/lib/gtag";
 import Button from "@/ui/Button";
 
 const navLinks = [
@@ -46,7 +47,13 @@ export default function Navbar() {
             variant="primary"
             size="sm"
             className="hidden lg:inline-flex items-center gap-1.5 shrink-0"
-          >
+            onClick={() =>
+              trackEvent("resume_download", {
+              location: "navbar",
+              file_name: "Ranajit_Dey_Resume.pdf",
+                  })
+                }
+            >
             RESUME
             <Download size={18} strokeWidth={3} />
           </Button>
