@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight, type LucideIcon } from "lucide-react";
+import { trackEvent } from "@/lib/gtag";
 
 type Tone = "neutral" | "accent";
 
@@ -104,6 +105,12 @@ export default function FolderCard({
           href={ctaHref}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() =>
+            trackEvent("project_click", {
+              project_title: title,
+              link_type: ctaLabel === "GITHUB_REPOSITORY" ? "github" : "live_demo",
+            })
+          }
           className={`block text-center py-2 md:py-3 border-2 md:border-4 border-black font-display text-[10px] sm:text-xs md:text-button-text uppercase tracking-wide shadow-neo-sm transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-neo ${t.cta}`}
         >
           {ctaLabel === "GITHUB_REPOSITORY" ? "GITHUB" : ctaLabel}
@@ -115,6 +122,12 @@ export default function FolderCard({
         href={ctaHref}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() =>
+          trackEvent("project_click", {
+            project_title: title,
+            link_type: ctaLabel === "GITHUB_REPOSITORY" ? "github" : "live_demo",
+          })
+        }
         className={`absolute top-0 right-1 md:right-3 w-7 h-7 md:w-11 md:h-11 rounded-full border-2 md:border-4 border-black flex items-center justify-center transition-transform hover:scale-105 active:scale-95 z-20 ${t.arrowBtn}`}
         aria-label={`Open ${title} link`}
       >
