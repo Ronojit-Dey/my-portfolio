@@ -45,7 +45,7 @@
 //   );
 // }
 
-
+"use client";
 import FolderCard from "@/ui/FolderCard";
 import ProjectSlotHazard from "@/ui/ProjectSlotHazard";
 import ProjectSlotSkeleton from "@/ui/ProjectSlotSkeleton";
