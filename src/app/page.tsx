@@ -12,6 +12,7 @@ import PersonJsonLd from "@/components/PersonJsonLd";
 export default function Home() {
   return (
     <>
+     <PersonJsonLd />
       <Navbar />
       <main className="max-w-container-max mx-auto px-margin-md">
         <Hero />
