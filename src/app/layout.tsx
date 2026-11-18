@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   verification: {
-    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
+    google: process.env.NEXT_GSC_VERIFICATION,
   },
   openGraph: {
     title: pageTitle,
