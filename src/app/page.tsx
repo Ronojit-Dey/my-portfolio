@@ -6,6 +6,8 @@ import Projects from "@/components/Projects";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import Location from "@/components/Location";
+import type { Metadata } from "next";
+import PersonJsonLd from "@/components/PersonJsonLd";
 
 export default function Home() {
   return (
@@ -22,4 +24,8 @@ export default function Home() {
       <Footer />
     </>
   );
+  
 }
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};

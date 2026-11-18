@@ -3,8 +3,9 @@ import Navbar from "@/components/Navbar";
 import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | RANAJIT_DEY",
+  title: "Privacy Policy",
   description: "How this site collects, uses, and protects visitor information.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPolicyPage() {
@@ -14,7 +15,7 @@ export default function PrivacyPolicyPage() {
       <main className="max-w-container-max mx-auto px-margin-md py-margin-lg">
         <h1 className="font-display text-headline-lg uppercase mb-2">PRIVACY_POLICY</h1>
         <p className="font-mono text-label-mono text-on-surface-variant mb-margin-lg">
-          LAST_UPDATED: JULY_2026
+          LAST_UPDATED: NOVEMBER_2026
         </p>
 
         <div className="max-w-3xl space-y-margin-md font-body text-body-md">
@@ -91,6 +92,21 @@ export default function PrivacyPolicyPage() {
                   className="underline hover:text-primary-container"
                 >
                   Microsoft&apos;s privacy statement
+                </a>
+                .
+              </li>
+               <li>
+                <strong>OpenFreeMap</strong> — map tiles for the location map. Your browser requests
+                map tiles directly from their servers, so they may receive your IP address and
+                browser details. The map shows only a general city-level area and never requests
+                your device location. See{" "}
+                <a
+                  href="https://openfreemap.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-primary-container"
+                >
+                  openfreemap.org
                 </a>
                 .
               </li>
