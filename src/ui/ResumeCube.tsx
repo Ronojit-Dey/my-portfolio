@@ -445,7 +445,7 @@ export default function ResumeCube({ faces, activeSection, onFaceSelect, onWebgl
 
   if (failed) {
     return (
-      <div className="flex h-full w-full items-center justify-center p-6">
+      <div className="absolute inset-0 flex items-center justify-center p-6">
         <div className="border-4 border-black bg-white p-4 text-center text-black shadow-[6px_6px_0_#ff5c00]">
           <div className="text-lg font-black uppercase">3D UNAVAILABLE</div>
           <p className="mt-2 font-mono text-xs">
@@ -456,5 +456,5 @@ export default function ResumeCube({ faces, activeSection, onFaceSelect, onWebgl
     );
   }
 
-  return <div ref={mountRef} className="h-full w-full touch-none select-none" />;
+  return <div ref={mountRef} className="absolute inset-0 touch-none select-none overflow-hidden" />;
 }
